@@ -7,6 +7,9 @@ HistoRange is a computational framework for spatial transcriptomics that uses re
 
 The code implements the core HistoRange workflow, including molecular scoring, histology-derived transport geometry, finite-element transport, contact exposure, covariance-aware spatial association testing, range estimation, and the accompanying specificity, robustness, and histology-evidence calculations.
 
+## Preprint
+
+
 ## How it works
 
 1. **Histology.** The registered RGB image is converted to optical density, separated into haematoxylin and eosin channels with a fixed stain basis, and thresholded into a tissue support that keeps internal holes (lumens, air spaces) as barriers.
