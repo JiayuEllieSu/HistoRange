@@ -8,7 +8,7 @@ HistoRange is a computational framework for spatial transcriptomics that uses re
 The code implements the core HistoRange workflow, including molecular scoring, histology-derived transport geometry, finite-element transport, contact exposure, covariance-aware spatial association testing, range estimation, and the accompanying specificity, robustness, and histology-evidence calculations.
 
 ## Preprint
-Manuscript submitted to PLOS Computational Biology. Preprint on biorxiv. 
+Manuscript submitted to PLOS Computational Biology. Preprint on [Biorxiv](). 
 
 
 ## How it works
